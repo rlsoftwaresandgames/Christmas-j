@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>The Jhanvi Chronicles</title>
+<meta name="claude:search" content="A Christmas storybook adventure game for Jhanvi. Break a wax seal, explore an illustrated map, collect hidden treasures, open letters and photos.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:wght@600&family=Lora&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><button id="mute">🔊 Sound on</button><span id="count">Treasures 0/5</span></header>
+<main>
+<section id="intro" class="on">
+ <h1>The Jhanvi Chronicles</h1><p class="hand">A little adventure through our memories</p>
+ <div class="env"><div class="paper"></div><div class="flap"></div><button id="seal" aria-label="Break the wax seal">J</button></div>
+ <p id="tap" class="hand">Tap the wax seal</p>
+ <p id="type" class="hand card" hidden></p><button id="start" class="btn" hidden>Start adventure</button>
+</section>
+<section id="map"><h2>Your treasure map</h2><p class="hand" id="hint">Follow the dotted trail</p><div id="places"></div></section>
+<section id="s0" class="card"><h2>The Beginning</h2><p class="hand">Dear Jhanvi,</p><p>Some people make ordinary days feel a little brighter.</p><p>So I collected a few little moments and made you something different this Christmas.</p><p>Nothing fancy, just a small reminder that you're appreciated.</p><button class="find">⭐</button></section>
+<section id="s1"><h2>Memory Garden</h2><p class="hand">Tap a picture to hold it closer</p><div id="gallery"></div><div id="film"></div><button class="find">🌸</button></section>
+<section id="s2" class="card"><h2>The Little Things</h2><div id="notes"></div>
+ <h3>A tiny puzzle</h3><p>Tap in order to send a letter.</p><div id="puzzle"><button data-n="2">📮 Post it</button><button data-n="0">✍️ Write it</button><button data-n="1">🕯️ Seal it</button></div>
+ <button id="skip">Skip puzzle</button><p id="secret" class="hand" role="status"></p><button class="find">✉️</button></section>
+<section id="s3" class="card"><h2>Secret Letters</h2><div id="letters"></div><button class="find">🎀</button></section>
+<section id="s4"><h2>Christmas Wonderland</h2><p class="hand">Tap the ornaments, then the gift</p><div class="tree"><b>★</b><button>🔴</button><br><button>🟡</button><button>🔵</button><br><button>🟣</button><button>🟢</button><button>🔴</button></div><p id="orn" class="hand" role="status"></p><button id="gift" aria-label="Open the gift">🎁</button><div id="wish" class="card hand" hidden>Merry Christmas, Jhanvi!<br>May your days be filled with happiness, laughter, beautiful surprises and countless reasons to smile.<br>Here's to more lovely memories ahead.</div><button class="find">🔔</button></section>
+<section id="s5">
+ <div class="window"><i></i></div><div class="cup">☕</div>
+ <div class="card"><p class="hand">Well, Jhanvi...<br>You've explored the memories, discovered the little secrets and reached the final destination.<br>But there's one memory we haven't made yet.</p><button id="reveal" class="btn">Turn the card</button>
+ <div id="invite" hidden><h2>How about we grab a coffee together sometime?</h2><p>Good coffee, random conversations and a little time together.</p><h3>So... coffee with me?</h3><button id="yes" class="btn">YES, LET'S GO! ☕</button><button id="maybe">Maybe another day</button><p id="reply" class="hand" role="status"></p></div></div>
+</section>
+<button id="back" class="btn" hidden>Collect stamp and return to map</button>
+</main>
+<dialog id="box"><div></div><button>Close</button></dialog><div id="toast" role="status"></div><div id="fx" aria-hidden="true"></div>
+<script src="config.js"></script><script src="script.js"></script></body></html>
