@@ -7,7 +7,7 @@ const CONFIG = {
     { image: "photos/photo2.jpg", caption: "One for the memory book", description: "", kind: "photo" },
     { image: "photos/photo3.jpg", caption: "This one deserved a frame", description: "", kind: "photo" },
     { image: "photos/photo4.jpg", caption: "A little more Jhanvi", description: "", kind: "photo" },
-    { image: "photos/screenshot1.jpg", caption: "Us, with your friend in the middle", description: "", kind: "screenshot" }
+    { image: "photos/screenshot1.jpg", caption: "us, with middleman 🤣", description: "", kind: "screenshot" }
   ],
   // Hidden notes. Replace with your own words.
   notes: [
